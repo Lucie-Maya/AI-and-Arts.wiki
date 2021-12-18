@@ -4,7 +4,7 @@ Inspiration
 
 I remember vividly watching 'Y a til un bla bla dans le musée"
 
-I was thinking of a way to modernise museum such as the Louvre and bring newer generations in it. 
+I was thinking of a way to modernise museum such as the Louvre and bring newer generations in it. Put more dynamism in the work 
 
 That way I wanted to place the visitors in a center of this piece.
 
@@ -13,3 +13,6 @@ There is different way the piece could adapt to the viewer :
 - Adapt to the mood of the veiwer 
 - The color palette adapt to what the veiwer is wearing 
 - In a more political aspect, a lot of classical art in European museum are mainly depicting people with white skintone. I would like to make the peice adapt to the skintone and maybe feature of the person, making them feel at home in the museum. 
+
+A lire : 
+https://www.museumnext.com/article/artificial-intelligence-and-the-future-of-museums/
