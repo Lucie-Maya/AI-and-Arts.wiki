@@ -1,6 +1,6 @@
-Inspirations : 
+# Inspirations : 
 
-explanation of the project : 
+## Explanation of the project : 
 
 Mortality is the only impossible task for a robot to acheive. Can a AI die ? What does it mean for an AI to die ? What ethical aspect would emerge in AI having more and more human capacity ? If an AI loose all it's data, is it its death? 
 
@@ -15,3 +15,7 @@ I want ot create a small AI/physical computing piece where an AI ask a human to 
 First I thought a chatbot would be the best interaction, you could discuss with the robots his ideas and why did it wanted to die. However I felt the death of a digital piece would be to abstract and the physicality of death could not be as tangible as having a physical interaction. 
 Then I thought having buttons to interact with the robot would be interesting.
 But finally I thought only your action of killing the bot mattered. So the only action the human could take would be to unplug the AI while listening to AI complaining.
+
+## A lire : 
+
+1. https://towardsdatascience.com/can-your-ai-have-emotions-7efc35721e12
