@@ -1,6 +1,6 @@
 This is the 1st page for the sensible AI 
 
-My idea of the project as of now (08/12/2021) : 
+# My idea of the project as of now (08/12/2021) : 
 
 sensible AI is asking the question on how we treat 'smart' appliances. With a world where AI is more and more available, the behaviour we choose to have with it is a subject that interest me. AI, like Alexa, mimic human speech and responses. They create para social relationship with converstational AI.
 
@@ -15,9 +15,17 @@ If it is left alone it will 'cry'
 If you handle it with care, it will purr slowly and emit small and affectionate sound 
 If you handle it to violently, it  
 
-A lire : 
-https://onlinelibrary.wiley.com/doi/full/10.1002/mar.21457
-https://medium.datadriveninvestor.com/have-you-ever-used-an-f-word-to-alexa-why-people-abuse-ai-f15dcc35aa1a
-https://arxiv.org/pdf/2109.09483.pdf
-https://www.researchgate.net/publication/285630192_Understanding_Human_Behaviors_with_an_Object_Functional_Role_Perspective_for_Robotics
-https://news.mit.edu/2019/teaching-ai-to-connect-senses-vision-touch-0617
+## A lire : 
+
+1. https://onlinelibrary.wiley.com/doi/full/10.1002/mar.21457
+2. https://medium.datadriveninvestor.com/have-you-ever-used-an-f-word-to-alexa-why-people-abuse-ai-f15dcc35aa1a
+3. https://arxiv.org/pdf/2109.09483.pdf
+4. https://www.researchgate.net/publication/285630192_Understanding_Human_Behaviors_with_an_Object_Functional_Role_Perspective_for_Robotics
+5. https://news.mit.edu/2019/teaching-ai-to-connect-senses-vision-touch-0617
+6. https://chatbotsmagazine.com/the-impact-of-alexa-and-google-home-on-consumer-behavior-c5753d838a38
+7. https://theconversation.com/ai-can-now-learn-to-manipulate-human-behaviour-155031
+8. https://lkcyber.medium.com/3-types-of-artificial-intelligence-and-human-relationships-expanding-on-the-art-piece-i-can-901f198a1737#:~:text=A%20type%20of%20AI%2Dhuman,takes%20place%20in%20Virtual%20Reality.&text=Humans%20can%20interact%20with%20other,one%20human%20in%20a%20conversation.
+
+### Arduino : 
+* LCD screen : https://www.arduino.cc/en/Tutorial/LibraryExamples/HelloWorld
+* https://create.arduino.cc/projecthub/SBR/working-with-piezo-c56fe1
