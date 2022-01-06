@@ -16,5 +16,7 @@ There is different way the piece could adapt to the viewer :
 
 I chose the last option, the subject of discrimination and racism in classic art museum  is complex and 
 
+I would also like to see how people react to seing their features on something like an artwork. I remember seeing deepfaced of Staline, animated face, and looks really weird. Would people be interested by seing their faces slowly moving and animating.
+
 A lire : 
 https://www.museumnext.com/article/artificial-intelligence-and-the-future-of-museums/
