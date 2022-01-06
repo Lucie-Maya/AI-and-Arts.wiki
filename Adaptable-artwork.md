@@ -18,5 +18,12 @@ I chose the last option, the subject of discrimination and racism in classic art
 
 I would also like to see how people react to seing their features on something like an artwork. I remember seeing deepfaced of Staline, animated face, and looks really weird. Would people be interested by seing their faces slowly moving and animating.
 
-A lire : 
+the use of facial recognition in a museum also ask ethical question on it's use. Even if facial recognition would if this case make the museum experience more personnalised, it would also risk data leaks and information taken from the user without it's consent.
+
+Lu : 
 https://www.museumnext.com/article/artificial-intelligence-and-the-future-of-museums/
+https://www.museumnext.com/article/artificial-intelligence-audio-guide/
+https://www.museumnext.com/article/what-implications-are-there-with-facial-recognition-technology-for-museums/
+
+A lire : 
+
