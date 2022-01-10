@@ -1,5 +1,12 @@
 Design concept and evolution : 
 
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1545.JPG " width="500">
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1547.JPG " width="500">
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1549.JPG " width="500">
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1552.JPG " width="500">
+
+
+
 What will I do : 
 
 1. sketch 
