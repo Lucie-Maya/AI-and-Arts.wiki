@@ -1,9 +1,11 @@
 Design concept : 
 
-![](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1541.JPG)
-![](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1543.JPG)
-![](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%201.jpg)
-![](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%202.jpg)
+<img src ="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1541.JPG" width="500">
+<img src ="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1543.JPG" width="500">
+<img src ="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%201.jpg" width="500">
+<img src ="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%202.jpg" width="500">
+
+
 
 What will I do : 
 
