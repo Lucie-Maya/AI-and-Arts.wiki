@@ -2,7 +2,7 @@ This is the 1st page for the sensible AI
 
 # My idea of the project as of now (08/12/2021) : 
 
-sensible AI is asking the question on how we treat 'smart' appliances. With a world where AI is more and more available, the behaviour we choose to have with it is a subject that interest me. AI, like Alexa, mimic human speech and responses. They create para social relationship with converstational AI.
+Sensible AI is asking the question on how we treat 'smart' appliances. With a world where AI is more and more available, the behaviour we choose to have with it is a subject that interest me. AI, like Alexa, mimic human speech and responses. They create para social relationship with converstational AI.
 
 I also want to touch on the materiality that AI could take. All conversational AI are in a static form with no other way of perception and expression than sound. With the sensible AI I want to create another way of interacting with AI 
 Materiality of AI 
@@ -14,6 +14,7 @@ I want to create a ball (or 3 with different exterior aspect) which will react t
 If it is left alone it will 'cry'
 If you handle it with care, it will purr slowly and emit small and affectionate sound 
 If you handle it to violently, it  
+It also talk about consent. 
 
 ## A lire : 
 
