@@ -1,6 +1,4 @@
-This is the 1st page for the sensible AI 
-
-# My idea of the project as of now (08/12/2021) : 
+## Project explanation : 
 
 Sensible AI is asking the question on how we treat 'smart' appliances. With a world where AI is more and more available, the behaviour we choose to have with it is a subject that interest me. AI, like Alexa, mimic human speech and responses. They create para social relationship with converstational AI.
 
@@ -15,6 +13,16 @@ If it is left alone it will 'cry'
 If you handle it with care, it will purr slowly and emit small and affectionate sound 
 If you handle it to violently, it  
 It also talk about consent. 
+
+## Project : 
+
+The viewer should take the ball in their hands and interact with the ball to hopefully create a relationship with the ball. 
+
+![Visualisation of the sensible ball](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%201.jpg)
+
+[You can find and test the circuit on this link](https://www.tinkercad.com/things/8eyATpjGGUX-sensible-ai-/editel)
+
+![circuit of the sensible ball](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/sensible%20AI%20-%20circuit.PNG)
 
 ## A lire : 
 
