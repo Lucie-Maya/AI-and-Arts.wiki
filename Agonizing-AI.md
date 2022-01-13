@@ -1,5 +1,3 @@
-# Inspirations : 
-
 ## Explanation of the project : 
 
 Mortality is the only impossible task for a robot to acheive. Can a AI die ? What does it mean for an AI to die ? What ethical aspect would emerge in AI having more and more human capacity ? If an AI loose all it's data, is it its death? 
@@ -16,6 +14,18 @@ First I thought a chatbot would be the best interaction, you could discuss with 
 Then I thought having buttons to interact with the robot would be interesting.
 But finally I thought only your action of killing the bot mattered. So the only action the human could take would be to unplug the AI while listening to AI complaining.
 
-## A lire : 
+## Project :
+
+This is a 3D model of what the project should look like : 
+
+![3D model of the agonizing AI ](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/t725.png)
+
+[You can find and test the circuit on this link!](https://www.tinkercad.com/things/0ZDDLdbIaNa-agonising-ai-/editel)
+
+![Circuit for the Agonizing AI](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/agonising%20AI%20-%20circuit.PNG)
+
+I linked the code of the project on the main 'code' section with the name of the project in it.
+
+## Bibliography : 
 
 1. https://towardsdatascience.com/can-your-ai-have-emotions-7efc35721e12
