@@ -24,6 +24,12 @@ The viewer should take the ball in their hands and interact with the ball to hop
 
 ![circuit of the sensible ball](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/sensible%20AI%20-%20circuit.PNG)
 
+I made my friends test the project. They were quite ammused by touching and surprised when it reacted to the pressure they put.
+
+<img src = "https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1582.JPG" width = "500">
+<img src = "https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1576.JPG" width = "400">
+<img src = "https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/IMG_1575.JPG" width = "400">
+
 ## A lire : 
 
 1. https://onlinelibrary.wiley.com/doi/full/10.1002/mar.21457
