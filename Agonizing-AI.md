@@ -26,6 +26,11 @@ This is a 3D model of what the project should look like :
 
 I linked the code of the project on the main 'code' section with the name of the project in it.
 
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1564.JPG" width ="600">
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1566.JPG" width ="400 ">
+<img src="https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/IMG_1567.JPG" width ="400 ">
+
+
 ## Bibliography : 
 
 1. https://towardsdatascience.com/can-your-ai-have-emotions-7efc35721e12
