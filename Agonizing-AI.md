@@ -28,7 +28,7 @@ This is a 3D model of what the project should look like :
 
 ![3D model of the agonizing AI ](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/t725.png)
 
-[You can find and test the circuit on this link!](https://www.tinkercad.com/things/0ZDDLdbIaNa-agonising-ai-/editel)
+[You can find and test the circuit on this link!](https://www.tinkercad.com/things/0ZDDLdbIaNa)
 
 ![Circuit for the Agonizing AI](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%203%20-%20Agonizing%20artwork/image/agonising%20AI%20-%20circuit.PNG)
 
