@@ -28,7 +28,7 @@ The viewer should take the ball in their hands and interact with the ball to hop
 
 ![Visualisation of the sensible ball](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/Untitled_Artwork%201.jpg)
 
-[You can find and test the circuit on this link](https://www.tinkercad.com/things/8eyATpjGGUX-sensible-ai-/editel)
+[You can find and test the circuit on this link](https://www.tinkercad.com/things/8eyATpjGGUX)
 
 ![circuit of the sensible ball](https://github.com/Lucie-Maya/AI-and-Arts/blob/main/Project%202%20-%20Sensible%20AI/image/sensible%20AI%20-%20circuit.PNG)
 
