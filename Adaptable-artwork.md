@@ -20,6 +20,8 @@ I would also like to see how people react to seing their features on something l
 
 the use of facial recognition in a museum also ask ethical question on it's use. Even if facial recognition would if this case make the museum experience more personnalised, it would also risk data leaks and information taken from the user without it's consent.
 
+final project link : https://editor.p5js.org/luciemayabrosson/full/q4skEEsHP
+
 Lu : 
 https://www.museumnext.com/article/artificial-intelligence-and-the-future-of-museums/
 https://www.museumnext.com/article/artificial-intelligence-audio-guide/
